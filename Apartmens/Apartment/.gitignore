@@ -1,0 +1,12 @@
+# Visual Studio and .NET specific ignores
+[Bb]in/
+[Oo]bj/
+*.pdb
+*.suo
+*.user
+*.vspscc
+*.vssscc
+*.csproj.user
+*.sln.docstates
+.vs/
+# NuGet packages
