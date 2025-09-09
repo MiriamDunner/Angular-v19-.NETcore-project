@@ -1,0 +1,31 @@
+
+
+<div *ngIf="loading" class="loader-container">
+  <div class="loader"></div>
+  <p>טוען נתונים...</p>
+</div>
+<div class="button-group">
+  <button *ngFor="let year of years" (click)="showChart(year)">
+    {{ year }}
+  </button>
+</div >
+  <div *ngIf="selectedYear" class="selected">
+    <h2 class="selected-title">נתונים עבור שנת {{ selectedYear }}</h2>
+  </div>
+  <div class="chart">
+  <ngx-charts-bar-vertical
+    *ngIf="chartData.length"
+    [view]="view"
+    [scheme]="colorScheme"
+    [results]="chartData"
+    [xAxis]="true"
+    [yAxis]="true"
+    [legend]="false"
+    [showDataLabel]="true">
+  </ngx-charts-bar-vertical>
+</div>
+<div>
+  <button class="back-btn" (click)="goHome()">חזרה לדף הבית</button>
+</div>
+
+
