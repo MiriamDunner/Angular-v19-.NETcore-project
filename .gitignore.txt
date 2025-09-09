@@ -1,0 +1,16 @@
+# Angular
+/node_modules
+/dist
+.angular/cache
+.vscode/
+
+# DotNet
+/bin
+/obj
+.vs/
+*.csproj.user
+*.suo
+*.sln.DotSettings
+*.user
+*.pdb
+*.zip
